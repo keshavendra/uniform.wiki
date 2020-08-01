@@ -1,0 +1,2 @@
+Welcome to the uniform wiki!
+My first wiki page. Not sure what it is used for.
